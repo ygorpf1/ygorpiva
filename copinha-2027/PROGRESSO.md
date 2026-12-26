@@ -1,20 +1,22 @@
 # Guia da Copinha 2027: ponto de retomada
 
-Última atualização: 24/12/2026. Etapa: piloto do Grupo 9 entregue, à espera da aprovação de Ygor.
+Última atualização: 26/12/2026. Etapa: piloto aprovado e lote 1 entregue (Grupos 8, 15, 21 e 25).
 
 ## Arquivos
 
 - `base-copinha-2027.xlsx` é a fonte de tudo. As abas são ligadas pelo código do clube, como `ponte-preta-sp`.
 - `modelo.html` tem o visual. `gerar_guia.py` lê a planilha, confere a integridade e gera `index.html`.
 - `index.html` é gerado. Não edite à mão.
-- `grupo-09.pdf` é a impressão do piloto.
+- `grupo-08.pdf`, `09`, `15`, `21` e `25` são as impressões dos grupos com ficha.
 - `modelo-email-assessorias.md` é o pedido de fotos.
 
 ## Situação
 
 - Completo para os 32 grupos: composição, cidade-sede, nome do estádio, 192 jogos com data, horário e transmissão, regulamento, chaveamento e campeões.
 - Grupo 9 (Franca): fichas pesquisadas. Nenhuma pré-lista nominal foi localizada.
-- Demais 31 grupos: faltam fichas, elencos e capacidade dos estádios.
+- Lote 1, Grupos 8, 15, 21 e 25: 16 fichas. São Paulo (40 nomes) e Vasco (30) têm pré-lista. O Pinheiro joga com o elenco da Liga de Rosário, ainda sem nomes. Os outros 13 trazem nomes de estudo.
+- Grupo 12 mudou de Tietê para Santana de Parnaíba (ge e Comercial de Tietê, 23/12). Falta ver a tabela oficial atualizada.
+- Demais 27 grupos: faltam fichas, elencos e capacidade dos estádios.
 
 ## Regras combinadas com Ygor
 
@@ -27,9 +29,9 @@
 
 ## Próximos passos
 
-1. Receber a aprovação do piloto.
-2. Primeiro lote, começando pelo Grupo 21 (Mogi das Cruzes). Ygor narra União Mogi x Barra em 03/01, às 8h45.
-3. Já localizadas para os próximos lotes, segundo a imprensa: pré-listas de São Paulo, Ceará e Vasco.
+1. Lote 2, com quatro grupos a combinar com Ygor. O Ceará tem pré-lista no Diário do Nordeste.
+2. Antes de 2 e 3 de janeiro, buscar de novo as listas dos Grupos 9 e 21, que Ygor narra.
+3. Pedir a Ygor a tabela atualizada da FPF, com a mudança do Grupo 12.
 4. Em 2 e 3 de janeiro, trocar os elencos pelas listas definitivas.
 
 ## Acesso às fontes
