@@ -1,115 +1,220 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Guia da Copinha 2027</title>
-<meta name="claude:search" content="Guia de consulta da Copa São Paulo de Futebol Júnior 2027, com grupos, jogos, estádios, fichas de clubes, elencos, regulamento, mata-mata e campeões. Tem busca por jogador, time e cidade e filtro por grupo. Visual em violeta, amarelo e branco.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="Guia de consulta da Copa São Paulo de Futebol Júnior 2027 para equipes de transmissão. Traz a página de cada jogo com os dois times lado a lado, grupos, fichas e elencos dos 128 clubes, cidades-sede e estádios com curiosidades, regulamento, mata-mata e campeões. Tem busca por jogador, time e cidade.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#150a26);--ink:light-dark(#1d1030,#f4effc);--mut:light-dark(#5f5470,#b9abd0);--sup:light-dark(#f3eefb,#23133d);--lin:light-dark(#d9cdec,#3e2a61);--vio:light-dark(#5b14c4,#c9a6ff);--campo:#5b14c4;--am:#ffe03a;--dv:light-dark(#a80f56,#ff8fbd)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150a26);--ink:light-dark(#1d1030,#f4effc);--mut:light-dark(#5c5070,#bbaed2);--sup:light-dark(#f4f0fb,#22133b);--sup2:light-dark(#e8dff8,#33205a);--lin:light-dark(#dcd2ee,#3e2a61);--vio:light-dark(#5b14c4,#cbaaff);--campo:#5b14c4;--am:#ffe03a;--dv:light-dark(#a80f56,#ff8fbd);--topo:64px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Arial Narrow",Arial,sans-serif;overflow-x:clip}
-.in{max-width:1180px;margin:auto;padding-inline:max(16px,3vw)}
-header{background:var(--campo);color:#fff;padding-block:22px 0}
-h1{font-size:clamp(32px,6vw,52px);line-height:1.02;margin:0;font-weight:800;font-stretch:80%}
-h1 a{color:inherit;text-decoration:none}
-header p{margin:6px 0 16px;max-width:60ch}
-.ctl{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px}
-.ctl label{font-size:14px;display:block;margin-bottom:3px}
-input,select{width:100%;height:48px;font:inherit;font-size:16px;border:0;border-radius:6px;padding:0 12px;background:#fff;color:#1d1030}
-nav{display:flex;overflow-x:auto;margin-top:14px;gap:4px}
-nav a{flex:none;color:#fff;text-decoration:none;padding:11px 14px;border-radius:6px 6px 0 0;font-weight:600}
-nav a[aria-current]{background:var(--bg);color:var(--ink)}
-:focus-visible{outline:3px solid var(--am);outline-offset:2px}
-main{padding-block:24px 56px}main:focus{outline:0}
-h2{font-size:clamp(26px,4vw,36px);line-height:1.08;margin:0 0 8px;font-stretch:85%}h3{font-size:20px;margin:28px 0 8px}
-a{color:var(--vio)}p{max-width:72ch;margin:0 0 10px}.mut{color:var(--mut)}small,.peq{font-size:14px}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:14px}
-.cx{background:var(--sup);border-radius:8px;padding:14px 16px}.cx h3{margin:0 0 2px}
-ul{list-style:none;padding:0;margin:0}
-.cx li a{display:block;padding:8px 0;font-weight:600;text-decoration:none}
-.cx li+li{border-top:1px solid var(--lin)}
-.jogo{display:grid;grid-template-columns:62px minmax(0,1fr) minmax(0,180px);gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--lin);align-items:baseline}
-.jogo b.h{font-size:21px;font-variant-numeric:tabular-nums;font-stretch:80%}
-.jogo .t a{font-weight:700;font-size:18px;text-decoration:none;color:var(--ink)}.jogo .t a:hover{text-decoration:underline}
-.jogo .t small{display:block;color:var(--mut)}.jogo .tv{font-size:14px}
-dl{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:0 18px;margin:0}
-dt{font-weight:700;padding:9px 0}dd{margin:0;padding:9px 0}dt,dd{border-bottom:1px solid var(--lin)}
-.ac{color:var(--dv);font-weight:600}
-.av{background:var(--am);color:#1d1030;border-radius:8px;padding:12px 16px;margin:12px 0;max-width:none}.av a{color:#1d1030}
-.duas{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:30px}
-.jg{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--lin);break-inside:avoid}
-.ini{flex:none;width:44px;height:44px;border-radius:50%;background:var(--campo);color:#fff;display:grid;place-items:center;font-weight:700}
-.jg b{display:block}.jg div{flex:1}
-.el{columns:2 330px;column-gap:30px}
-.dst li{padding:9px 0;border-bottom:1px solid var(--lin)}
-button{font:inherit;font-weight:600;height:44px;padding:0 16px;border:0;border-radius:6px;background:var(--campo);color:#fff;cursor:pointer}
-.linha{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 18px}
-.dias{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}.dias button{background:var(--sup);color:var(--ink)}.dias [aria-pressed=true]{background:var(--campo);color:#fff}
-@media(max-width:700px){.duas{grid-template-columns:minmax(0,1fr)}.jogo{grid-template-columns:56px minmax(0,1fr)}.jogo .tv{grid-column:2}.ctl{grid-template-columns:minmax(0,1fr) 112px}dl{display:block}dt{border:0;padding-bottom:0}dd{padding-top:2px}}
-.sp{display:none}
-@media print{:root{color-scheme:light!important}@page{margin:12mm}.duas{display:block}.el{columns:2;column-gap:7mm}.jg{padding:4px 0;gap:8px;font-size:9pt;line-height:1.3}.jg .peq,.mut.peq{font-size:8pt}.jogo{grid-template-columns:62px minmax(0,1fr) 130px;padding:6px 0}dt,dd{padding:5px 0}h3{margin:14px 0 4px}body{font-size:10.5pt}header .ctl,nav,.linha,.dias,.np{display:none!important}header{background:none;color:#1d1030;padding:0}header h1{font-size:20pt}main{padding:8px 0}.quebra{break-before:page}.jogo,.cx,.av{break-inside:avoid}h3{break-after:avoid}a{color:inherit;text-decoration:none}.ini{width:30px;height:30px;font-size:9pt;print-color-adjust:exact}.sp{display:block}}
+html{scroll-padding-top:calc(var(--topo) + 82px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 Archivo,"Arial Narrow",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+::selection{background:var(--am);color:#1d1030}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,2.5vw)}
+a{color:var(--vio);text-underline-offset:3px}p{max-width:70ch;margin:0 0 10px;text-wrap:pretty}
+h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance;font-stretch:88%}
+h1{font-size:1.875rem;font-weight:800}h2{font-size:1.375rem;font-weight:750;margin:36px 0 12px}h3{font-size:1.0625rem;font-weight:700;margin:22px 0 6px}
+ul{list-style:none;padding:0;margin:0}.mut{color:var(--mut)}.peq{font-size:.875rem}
+:focus-visible{outline:3px solid var(--vio);outline-offset:2px;border-radius:6px}
+main:focus{outline:0}main{padding-block:22px 72px;min-height:70vh}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+
+.topo{position:sticky;top:0;z-index:5;background:var(--campo);color:#fff}
+.topo .in{display:flex;align-items:center;gap:20px;height:var(--topo)}
+.marca{color:#fff;text-decoration:none;font-weight:800;font-size:1.1875rem;font-stretch:80%;line-height:1.05;flex:none}
+.busca{flex:1;position:relative;max-width:560px;margin-left:auto}
+.busca svg{position:absolute;left:12px;top:11px;color:#5c5070;pointer-events:none}
+input[type=search]{width:100%;height:44px;font:inherit;border:0;border-radius:10px;padding:0 12px 0 42px;background:#fff;color:#1d1030;caret-color:var(--campo)}
+input::placeholder{color:#5c5070}.topo :focus-visible{outline-color:var(--am)}
+.menu{background:var(--sup);border-bottom:1px solid var(--lin)}
+.menu .in{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.menu a{flex:none;display:flex;align-items:center;gap:7px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem;padding:12px 11px;border-bottom:3px solid transparent}
+.menu a:hover{color:var(--vio)}.menu a[aria-current]{color:var(--vio);border-color:var(--vio)}.menu svg,.menu .so-m{display:none}
+
+.volta{display:inline-flex;align-items:center;gap:4px;font-weight:600;text-decoration:none;min-height:44px;margin:-10px 0 4px}
+.bt{font:inherit;font-weight:600;font-size:.9375rem;min-height:44px;padding:0 14px;border:1px solid var(--lin);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.bt:hover{background:var(--sup);border-color:var(--vio)}.bt[aria-pressed=true]{background:var(--campo);border-color:var(--campo);color:#fff}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+select{font:inherit;font-weight:600;font-size:.9375rem;height:44px;border:1px solid var(--lin);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 16px}
+.dias{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(74px,1fr);gap:6px;overflow-x:auto;margin:16px 0 0;padding:3px;scrollbar-width:none}
+.dias button{font:inherit;cursor:pointer;border:1px solid var(--lin);background:var(--bg);color:var(--ink);border-radius:12px;padding:8px 4px;line-height:1.2;display:grid;justify-items:center}
+.dias b{font-size:1.25rem;font-stretch:85%}.dias small{font-size:.8125rem;color:var(--mut)}
+.dias button:hover{border-color:var(--vio)}.dias [aria-pressed=true]{background:var(--campo);border-color:var(--campo);color:#fff}.dias [aria-pressed=true] small{color:#fff}
+
+.hora{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 18px;border-top:1px solid var(--lin);padding:14px 0}
+.hora>h3{margin:14px 0 0;font-size:1.375rem;font-variant-numeric:tabular-nums;font-stretch:80%}
+.jogo{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 44px;gap:4px 18px;align-items:center;padding:12px 6px 12px 12px;border-radius:12px}
+.jogo:hover{background:var(--sup)}
+.jogo .ts{color:inherit;text-decoration:none;display:grid;gap:7px}.jogo .ts::after{content:"";position:absolute;inset:0;border-radius:12px}
+.time{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.0625rem;line-height:1.2}
+.jogo .on{font-size:.875rem;line-height:1.4;color:var(--mut)}.jogo .on b{color:var(--ink);font-weight:600}
+.cor{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--mut);display:grid;place-items:center;font-size:.6875rem;font-weight:700;background:var(--sup2)}
+.estrela{position:relative;z-index:1;width:44px;height:44px;border:0;background:none;color:var(--mut);cursor:pointer;display:grid;place-items:center;border-radius:10px}
+.estrela:hover{color:var(--vio);background:var(--sup2)}.estrela[aria-pressed=true]{color:var(--vio)}.estrela[aria-pressed=true] svg{fill:currentColor}
+
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.cx{background:var(--sup);border-radius:14px;padding:16px}
+.cx>h2,.cx>h3{margin:0}.cx>h3 a{text-decoration:none;font-size:1.1875rem}
+.lt a{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:600;min-height:44px;border-top:1px solid var(--lin);line-height:1.2}
+.lt a:hover{color:var(--vio)}.lt small{margin-left:auto;font-weight:400;color:var(--mut);font-size:.875rem;text-align:right;flex:none}
+.cab{background:var(--sup);border-radius:16px;padding:20px}
+.cab .cor{width:46px;height:46px;font-size:1rem}
+.conf{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center}
+.conf a{display:grid;justify-items:center;gap:8px;text-align:center;color:inherit;text-decoration:none;font-weight:800;font-size:1.375rem;line-height:1.1;font-stretch:88%}.conf a:hover{text-decoration:underline}
+.conf i{font-style:normal;color:var(--mut);font-weight:600}
+.linha{display:flex;flex-wrap:wrap;gap:4px 20px;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--lin);font-weight:600}
+.selo{display:inline-block;border-radius:999px;padding:3px 11px;font-size:.875rem;font-weight:600;background:var(--sup2);color:var(--ink)}
+.lado .selo{margin-top:8px}.selo.ok{background:var(--am);color:#1d1030}
+.pular{position:sticky;top:var(--topo);z-index:3;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin-top:10px;border-bottom:1px solid var(--lin);scrollbar-width:none}
+.pular .bt{flex:none}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+dl{margin:0}dl>div{padding:9px 0;border-bottom:1px solid var(--lin)}dt{font-size:.875rem;color:var(--mut)}dd{margin:0;font-weight:600}dd .peq,dd.n{font-weight:400}
+.dad{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 28px}
+.ac{color:var(--dv)}
+.lista li{padding:9px 0;border-bottom:1px solid var(--lin);max-width:74ch}
+.pontos li{padding:4px 0 4px 18px;position:relative;max-width:70ch}.pontos li::before{content:"";position:absolute;left:2px;top:.85em;width:7px;height:7px;border-radius:50%;background:var(--vio)}
+.aviso{background:var(--am);color:#1d1030;border-radius:12px;padding:12px 16px;max-width:none;margin:10px 0}.aviso a{color:#1d1030}
+.el{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 28px}
+.duas .el{grid-template-columns:minmax(0,1fr)}
+.jg{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--lin);break-inside:avoid;line-height:1.35}
+.ini{flex:none;width:42px;height:42px;border-radius:50%;background:var(--sup2);color:var(--ink);display:grid;place-items:center;font-weight:700;font-size:.9375rem}
+.jg b{display:block}
+.barra{display:block;height:8px;border-radius:4px;background:var(--campo)}
+.vazio{padding:28px 0}.sp{display:none}
+
+@media(max-width:760px){
+.filtros select{flex:1 1 40%;width:40%}
+:root{--topo:60px}html{scroll-padding-top:142px}
+.topo .in{gap:12px}.marca{font-size:1rem;max-width:72px}.marca .so-d{display:none}
+.menu{position:fixed;inset:auto 0 0;z-index:6;border:0;border-top:1px solid var(--lin);padding-bottom:env(safe-area-inset-bottom)}
+.menu .in{padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.menu a{flex-direction:column;gap:2px;font-size:.8125rem;padding:8px 2px 7px;border:0}.menu svg{display:block}.menu .so-d{display:none}.menu .so-m{display:flex}
+main{padding-bottom:110px}h1{font-size:1.625rem}
+.hora{grid-template-columns:minmax(0,1fr)}.hora>h3{margin:0 0 2px}
+.jogo{grid-template-columns:minmax(0,1fr) 44px;margin-inline:-8px;padding-inline:8px 2px}.jogo .ts{grid-column:1}.jogo .estrela{grid-column:2;grid-row:1}.jogo .on{grid-column:1/-1}
+.duas{grid-template-columns:minmax(0,1fr)}.cab{padding:16px}.conf a{font-size:1.125rem}
+.lado{display:none}.lado.vis{display:block}}
+@media(min-width:761px){.troca{display:none!important}}
+@media print{:root{color-scheme:light!important}@page{margin:12mm}html,body{font-size:9.5pt}.topo,.menu,.np,.acoes,.volta,.pular,.estrela,.filtros,.troca{display:none!important}main{padding:0}h1{font-size:17pt}h2{font-size:12.5pt;margin:12px 0 4px}h3{margin:9px 0 2px}h2,h3{break-after:avoid}.lado{display:block!important}.cab,.cx{border:1px solid #ccc;background:none;padding:10px;break-inside:avoid}.duas{gap:0 8mm;grid-template-columns:repeat(2,minmax(0,1fr))}.el{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 7mm}.duas .el{grid-template-columns:1fr}.jg{padding:3px 0;gap:7px;font-size:8.5pt;line-height:1.25}.jg .peq,.peq{font-size:8pt}.ini{width:26px;height:26px;font-size:8pt;print-color-adjust:exact}.cor{print-color-adjust:exact}.jogo{padding:4px 0;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.jogo .ts{gap:3px}.hora{padding:5px 0;break-inside:avoid}dl>div,.lista li{padding:4px 0;break-inside:avoid}.aviso{border:1px solid #999;background:none;padding:6px 10px}a{color:inherit;text-decoration:none}.quebra{break-before:page}#a-sede{break-before:page}.dad{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5mm}.hora>h3{font-size:12pt}.sp{display:block}}
 </style></head><body>
-<header><div class="in"><h1><a href="#inicio">Guia da Copinha 2027</a></h1><p>57ª Copa São Paulo de Futebol Júnior, de 2 a 25 de janeiro. São 128 clubes, 32 grupos e final no Pacaembu.</p>
-<div class="ctl"><div><label for="q">Buscar jogador, time ou cidade</label><input id="q" type="search" autocomplete="off" placeholder="Ex.: Ponte Preta, Damião, Franca"></div><div><label for="fg">Grupo</label><select id="fg"><option value="">Todos</option></select></div></div>
-<nav aria-label="Seções"><a href="#inicio">Jogos</a><a href="#grupos">Grupos</a><a href="#regulamento">Regulamento</a><a href="#mata-mata">Mata-mata</a><a href="#campeoes">Campeões</a><a href="#estadios">Estádios</a><a href="#fontes">Fontes e dúvidas</a></nav></div></header>
+<header class="topo"><div class="in"><a class="marca" href="#jogos"><span class="so-d">Guia da </span>Copinha 2027</a>
+<div class="busca"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" autocomplete="off" aria-label="Buscar jogador, time ou cidade" placeholder="Jogador, time ou cidade"></div></div></header>
+<nav class="menu" aria-label="Seções"><div class="in">
+<a href="#jogos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Jogos</a>
+<a href="#grupos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>Grupos</a>
+<a href="#times"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.500 6v6c0 4.500 3.200 7.600 7.500 9 4.300-1.400 7.500-4.500 7.500-9V6z"/></svg>Times</a>
+<a href="#cidades"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Cidades</a>
+<a class="so-d" href="#mata-mata">Mata-mata</a><a class="so-d" href="#regulamento">Regulamento</a><a class="so-d" href="#campeoes">Campeões</a><a class="so-d" href="#duvidas">Dúvidas e fontes</a>
+<a class="so-m" href="#mais"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</a></div></nav>
 <main id="m" class="in" tabindex="-1"></main>
 <script>
 {
 const D=/*DADOS*/null;
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const V=s=>/^a confirmar$/i.test(s)||s===''?'<span class="ac">a confirmar</span>':E(s);
+const AC='a confirmar',tem=s=>s!==''&&s!=null&&!/^a confirmar$/i.test(s),V=s=>tem(s)?E(s):'<span class="ac">a confirmar</span>';
 const N=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const C=Object.fromEntries(D.clubes.map(c=>[c.codigo,c])),S=Object.fromEntries(D.estadios.map(e=>[e.codigo,e])),F=Object.fromEntries(D.fontes.map(f=>[f.codigo,f]));
-const G=n=>'Grupo '+n,nm=c=>`${c.nome_popular} (${c.uf})`,lk=k=>`<a href="#clube-${k}">${E(nm(C[k]))}</a>`,dm=d=>d.slice(8)+'/'+d.slice(5,7);
-const ini=s=>{const p=s.split(/\s+/).filter(x=>x.length>2);return((p[0]||'?')[0]+(p.length>1?p[p.length-1][0]:'')).toUpperCase()};
-const est=e=>E(e.nome_oficial)+(e.apelido!=='a confirmar'?` (${E(e.apelido)})`:'');
-const jogo=(j,dia)=>`<li class="jogo"><b class="h">${dia?`<small style="display:block;font-size:14px">${E(j.dia)} ${dm(j.data)}</small>`:''}${E(j.horario)}</b><div class="t">${lk(j.mandante)} x ${lk(j.visitante)}<small>Jogo ${j.numero}, <a href="#grupo-${j.grupo}" style="font-weight:400;font-size:14px">grupo ${j.grupo}</a>, ${est(S[j.estadio_codigo])}, ${E(S[j.estadio_codigo].cidade)}</small></div><span class="tv">${E(j.transmissao)}</span></li>`;
-const fts=s=>[...new Set(String(s).split(';').map(x=>x.trim().split(' ')[0]))].map(k=>F[k]).filter(Boolean).map(f=>`<li class="peq" style="padding:3px 0">${/^http/.test(f.link)?`<a href="${E(f.link)}">${E(f.titulo)}</a>`:E(f.titulo)+' ('+E(f.link)+')'}, ${E(f.tipo)}, consulta em ${E(f.consultado_em.split('-').reverse().join('/'))}</li>`).join('');
-let dia='2027-01-02';
-const fil=()=>$('fg').value?+$('fg').value:0;
-const imp='<div class="linha np"><button data-imp>Imprimir ou salvar em PDF</button><span class="peq mut">Se o botão não abrir a impressão, use Ctrl+P ou o menu do navegador.</span></div>';
-const inicio=()=>{const g=fil(),dias=[...new Set(D.jogos.map(j=>j.data))].sort();
- const js=D.jogos.filter(j=>g?j.grupo===g:j.data===dia).sort((a,b)=>(a.data+a.horario).localeCompare(b.data+b.horario));
- return `<h2>${g?`Jogos do grupo ${g}`:`Jogos de ${dm(dia)}`}</h2>${g?'':`<div class="dias" role="group" aria-label="Dia">${dias.map(d=>`<button data-dia="${d}" aria-pressed="${d===dia}">${dm(d)}</button>`).join('')}</div>`}<p class="mut peq">${js.length} jogos. Horários de Brasília, conforme a tabela da FPF de 15 de dezembro, que pode mudar. O local do Grupo 12 já segue a mudança de 23 de dezembro.</p><ul>${js.map(j=>jogo(j,g)).join('')}</ul>`};
-const card=g=>`<div class="cx"><h3><a href="#grupo-${g.grupo}">Grupo ${g.grupo}</a></h3><p class="peq mut">${E(g.sede_na_tabela)}${g.sede_na_tabela!==g.cidade?', '+E(g.cidade):''}</p><ul>${[1,2,3,4].map(i=>`<li>${lk(g['clube_'+i])}</li>`).join('')}</ul></div>`;
-const grupos=()=>{const g=fil();return `<h2>${g?G(g):'Os 32 grupos'}</h2><p>Já têm ficha pesquisada os grupos ${D.grupos.filter(x=>x.status!=='só tabela').map(x=>x.grupo).join(', ').replace(/, (\d+)$/,' e $1')}. Os demais trazem por enquanto os dados da tabela da FPF.</p><div class="g">${D.grupos.filter(x=>!g||x.grupo===g).map(card).join('')}</div>`};
-const grupo=n=>{const g=D.grupos.find(x=>x.grupo===n);if(!g)return nada();const e=S[g.estadio_codigo];return `<h2>Grupo ${n}, em ${E(g.cidade)}</h2>${imp}<div class="duas"><div><h3 style="margin-top:0">Jogos</h3><ul>${D.jogos.filter(j=>j.grupo===n).map(j=>jogo(j,1)).join('')}</ul></div><div><div class="np"><h3 style="margin-top:0">Clubes</h3><div class="cx"><ul>${[1,2,3,4].map(i=>`<li>${lk(g['clube_'+i])}</li>`).join('')}</ul></div></div><h3>Estádio</h3>${estad(e)}<h3>No mata-mata</h3><p>${D.matamata.filter(p=>p.fase==='Segunda fase'&&[p.lado_a,p.lado_b].some(x=>x.endsWith('Grupo '+String(n).padStart(2,'0')))).map(p=>`Partida ${p.partida}: ${E(p.lado_a)} x ${E(p.lado_b)}.`).join('<br>')}</p></div></div><div class="sp">${g.status!=='só tabela'?[1,2,3,4].map(i=>`<div class="quebra">${clube(g['clube_'+i])}</div>`).join(''):''}</div>`};
-const estad=e=>`<p><b>${E(e.nome_oficial)}</b><br>Apelido: ${V(e.apelido)}<br>Cidade: ${E(e.cidade)}, ${E(e.uf)}<br>Capacidade: ${V(e.capacidade)}</p>${e.observacao?`<p class="peq mut">${E(e.observacao)}</p>`:''}`;
-const clube=k=>{const c=C[k];if(!c)return nada();const pj=D.jogadores.filter(p=>p.clube_codigo===k),ord=['Goleiro','Defensor','Meio-campista','Atacante'];
- const L=[['Nome completo','nome_completo'],['Apelido','apelido'],['Cidade','cidade'],['Cores','cores'],['Técnico do sub-20','tecnico_sub20','tecnico_obs'],['Copinha 2026','campanha_2026'],['Melhor campanha','melhor_campanha']];
- const at=p=>{const nc=p.nome_camisa,cf=nc!=='a confirmar',full=p.nome_completo!=='a confirmar'?p.nome_completo:'';const x=[],num=String(p.numero_copinha??'a confirmar')!=='a confirmar';
-  if(num)x.push(`camisa ${p.numero_copinha} na Copinha`);
-  x.push(p.ano_nascimento!=='a confirmar'?`nascido em ${p.ano_nascimento}`:p.idade_em_dez_2026!=='a confirmar'?`${p.idade_em_dez_2026} anos em dezembro de 2026`:'ano de nascimento a confirmar');
-  if(p.jogos_2026!=='')x.push(`${p.jogos_2026} ${p.jogos_2026===1?'jogo':'jogos'} e ${p.gols_2026} ${p.gols_2026===1?'gol':'gols'} em 2026`);
-  if(!num&&p.ultima_camisa_em_sumula&&p.ultima_camisa_em_sumula!=='a confirmar')x.push(`última camisa em súmula: ${p.ultima_camisa_em_sumula}`);
-  return `<li class="jg"><span class="ini" aria-hidden="true">${E(ini(cf?nc:full))}</span><div><b>${E(cf?nc:full)}</b>${cf&&full?`<span class="peq">${E(full)}</span><br>`:''}<span class="peq mut">${E(x.join(', '))}.${p.pronuncia?' Pronúncia: '+E(p.pronuncia)+'.':''}${p.observacao?' '+E(p.observacao):''}</span></div></li>`};
- const gr=[...ord,'a confirmar'].map(o=>[o,pj.filter(p=>p.posicao===o)]).filter(x=>x[1].length);
- const pl={'Goleiro':'Goleiros','Defensor':'Defensores','Meio-campista':'Meio-campistas','Atacante':'Atacantes','a confirmar':'Posição a confirmar'};
- return `<h2>${E(nm(c))}</h2><p><a href="#grupo-${c.grupo}">Grupo ${c.grupo}</a>, nome na tabela da FPF: ${E(c.nome_na_tabela_fpf)}</p>${imp}${c.ficha==='pendente'?'<p class="av">Ficha ainda não pesquisada. Por enquanto, só os jogos e a sede são confirmados.</p>':''}<div class="duas"><div><dl>${L.map(([r,f,o])=>`<dt>${r}</dt><dd>${V(c[f])}${f==='cidade'?', '+E(c.uf):''}${o&&c[o]?`<br><span class="peq mut">${E(c[o])}</span>`:''}</dd>`).join('')}</dl></div><div><h3 style="margin-top:0">Três destaques</h3><ul class="dst">${[1,2,3].map(i=>`<li>${V(c['destaque_'+i])}</li>`).join('')}</ul>${c.preparacao?`<h3>Como chega</h3><p>${E(c.preparacao)}</p>`:''}</div></div><h3>Jogos</h3><ul>${D.jogos.filter(j=>j.mandante===k||j.visitante===k).map(j=>jogo(j,1)).join('')}</ul><h3>Elenco</h3><p class="av">${E(c.situacao_elenco[0].toUpperCase()+c.situacao_elenco.slice(1))}${/\.$/.test(c.situacao_elenco)?'':'.'} ${c.ficha==='pendente'||pj.some(p=>String(p.numero_copinha??'a confirmar')!=='a confirmar')?'':'Números da Copinha a confirmar.'}</p>${gr.map(([o,l])=>`<h3>${pl[o]}</h3><ul class="el">${l.map(at).join('')}</ul>`).join('')}<h3>Fontes desta ficha</h3><ul>${fts(c.fontes)}</ul>`};
-const nada=()=>'<h2>Página não encontrada</h2><p><a href="#inicio">Voltar aos jogos</a></p>';
-const regul=()=>`<h2>Regulamento resumido</h2><p class="mut">Conforme o regulamento específico da FPF, de 15 de dezembro de 2026.</p><dl>${D.regulamento.map(r=>`<dt>${E(r.tema)}</dt><dd>${E(r.resumo)} <span class="peq mut">(${E(r.base_no_documento)})</span></dd>`).join('')}</dl>`;
-const mata=()=>{const f=[...new Set(D.matamata.map(p=>p.fase))];return `<h2>Mata-mata</h2><p>Os cruzamentos já estão definidos no regulamento. Data exata, horário e estádio de cada partida estão a confirmar, exceto a final, no Pacaembu.</p>${f.map(x=>{const l=D.matamata.filter(p=>p.fase===x);return `<h3>${E(x)}, ${E(l[0].datas)}</h3><div class="g">${l.map(p=>`<div class="cx peq"><b>Partida ${p.partida}</b><br>${E(p.lado_a)} x ${E(p.lado_b)}</div>`).join('')}</div>`}).join('')}`};
-const camp=()=>{const t={};D.campeoes.forEach(c=>{if(c.vice)(t[c.campeao]??=[]).push(c.ano)});const r=Object.entries(t).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));return `<h2>Corinthians lidera com ${t.Corinthians.length} títulos</h2><div class="duas"><div><h3>Ano a ano</h3><ul>${[...D.campeoes].reverse().map(c=>`<li class="jogo" style="grid-template-columns:62px minmax(0,1fr)"><b class="h">${c.ano}</b><div>${c.vice?`<b>${E(c.campeao)}</b>, ${E(c.placar_final)} sobre ${E(c.vice)}<br><span class="peq mut">${E(c.local_final)}</span>`:E(c.campeao)}</div></li>`).join('')}</ul></div><div><h3>Títulos por clube</h3><ul>${r.map(([n,a])=>`<li style="padding:7px 0"><b>${E(n)}: ${a.length}</b><span style="display:block;height:8px;border-radius:4px;background:var(--campo);width:${a.length/r[0][1].length*100}%"></span></li>`).join('')}</ul><p class="peq mut">Placares e locais vêm da Wikipédia e pedem conferência com a FPF antes da publicação.</p></div></div>`};
-const estads=()=>{const g=fil();return `<h2>Estádios</h2><p>O nome oficial segue a tabela da FPF. As capacidades são preenchidas junto com cada lote.</p><div class="g">${D.estadios.filter(e=>!g||e.grupo===g).map(e=>`<div class="cx"><h3>${e.grupo==='Final'?'Final':`<a href="#grupo-${e.grupo}">Grupo ${e.grupo}</a>`}</h3>${estad(e)}</div>`).join('')}</div>`};
-const fontes=()=>`<h2>Fontes e dúvidas</h2><h3>Divergências</h3><dl>${D.divergencias.map(d=>`<dt>${E(d.tema)}</dt><dd>${E(d.versoes)} ${E(d.qual_vale)}<br><span class="peq mut">Situação: ${E(d.situacao)}. Fontes: ${E(d.fontes)}.</span></dd>`).join('')}</dl><h3>Fontes consultadas</h3><dl>${D.fontes.map(f=>`<dt>${E(f.codigo)}</dt><dd>${fts(f.codigo).replace(/<\/?li[^>]*>/g,'')}</dd>`).join('')}</dl><h3>Alterações</h3><ul>${D.alteracoes.map(a=>`<li>${E(a.data.split('-').reverse().join('/'))}, ${E(a.lote)}: ${E(a.o_que_mudou)}</li>`).join('')}</ul>`;
-const busca=q=>{const t=N(q).trim().split(/\s+/),ok=s=>{s=N(s);return t.every(x=>s.includes(x))},g=fil();
- const cl=D.clubes.filter(c=>(!g||c.grupo===g)&&ok([c.nome_popular,c.uf,c.nome_na_tabela_fpf,c.nome_completo,c.apelido,c.cidade].join(' ')));
- const gs=D.grupos.filter(x=>(!g||x.grupo===g)&&ok([x.cidade,x.sede_na_tabela,S[x.estadio_codigo].nome_oficial,S[x.estadio_codigo].apelido].join(' ')));
- const pj=D.jogadores.filter(p=>(!g||C[p.clube_codigo].grupo===g)&&ok(p.nome_completo+' '+p.nome_camisa));
- const b=(h,l)=>l.length?`<h3>${h}</h3><ul>${l.join('')}</ul>`:'',li=x=>`<li style="padding:9px 0;border-bottom:1px solid var(--lin)">${x}</li>`;
- return `<h2>Resultados para “${E(q)}”</h2>`+(cl.length+gs.length+pj.length?b('Jogadores',pj.map(p=>li(`<b>${E(p.nome_camisa!=='a confirmar'?p.nome_camisa:p.nome_completo)}</b>, ${lk(p.clube_codigo)}${p.nome_camisa!=='a confirmar'&&p.nome_completo!=='a confirmar'?`<br><span class="peq mut">${E(p.nome_completo)}</span>`:''}`)))+b('Times',cl.map(c=>li(`${lk(c.codigo)}, grupo ${c.grupo}`)))+b('Cidades-sede e estádios',gs.map(x=>li(`<a href="#grupo-${x.grupo}">${E(x.cidade)}, grupo ${x.grupo}</a>, ${est(S[x.estadio_codigo])}`))):'<p>Nada encontrado. Os elencos ainda não pesquisados ou não localizados não aparecem na busca.</p>')};
-const R={inicio,grupos,regulamento:regul,'mata-mata':mata,campeoes:camp,estadios:estads,fontes};
-const rota=()=>decodeURIComponent(location.hash.slice(1))||'inicio';
-const pinta=()=>{const q=$('q').value.trim(),r=rota();$('m').innerHTML=q.length>1?busca(q):r.startsWith('clube-')?clube(r.slice(6)):r.startsWith('grupo-')?grupo(+r.slice(6)):(R[r]||nada)();
- document.querySelectorAll('nav a').forEach(a=>{const h=a.hash.slice(1),on=q.length<2&&(h===r||h==='grupos'&&/^(clube|grupo)-/.test(r));on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})};
-$('fg').insertAdjacentHTML('beforeend',D.grupos.map(g=>`<option value="${g.grupo}">${g.grupo}, ${E(g.cidade)}</option>`).join(''));
-$('q').addEventListener('input',pinta);
-$('fg').addEventListener('change',()=>{const r=rota();if(/^(clube|grupo)-/.test(r)&&$('q').value.trim().length<2){location.hash=fil()?'grupo-'+fil():'grupos'}else pinta()});
-addEventListener('hashchange',()=>{$('q').value='';if(/^(clube|grupo)-/.test(rota()))$('fg').value='';pinta();scrollTo(0,0);$('m').focus({preventScroll:true})});
-document.addEventListener('click',e=>{const d=e.target.closest('[data-dia]');if(d){dia=d.dataset.dia;pinta();document.querySelector(`[data-dia="${dia}"]`).focus()}
- if(e.target.closest('[data-imp]'))try{print()}catch{}
- const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash&&$('q').value){$('q').value='';pinta()}});
+const idx=(l,k)=>Object.fromEntries(l.map(x=>[x[k],x]));
+const C=idx(D.clubes,'codigo'),S=idx(D.estadios,'codigo'),SD=idx(D.sedes,'estadio_codigo'),F=idx(D.fontes,'codigo'),J=idx(D.jogos,'numero'),GR=idx(D.grupos,'grupo'),PJ={};
+D.jogadores.forEach(p=>(PJ[p.clube_codigo]??=[]).push(p));
+const nm=c=>`${c.nome_popular} (${c.uf})`,dm=d=>d.slice(8)+'/'+d.slice(5,7),hr=h=>h.replace(/^0/,'').replace(':00','h').replace(':','h');
+const DIA={sex:'sexta-feira',sab:'sábado','sáb':'sábado',dom:'domingo',seg:'segunda-feira',ter:'terça-feira',qua:'quarta-feira',qui:'quinta-feira'};
+const ini=s=>{const p=s.split(/\s+/).filter(x=>x.length>2);return((p[0]||s||'?')[0]+(p.length>1?p[p.length-1][0]:'')).toUpperCase()};
+const HX={branco:'#fff',preto:'#17131c',vermelho:'#d3202b',azul:'#1b4fc0',verde:'#12813f',amarelo:'#ffd21f',grena:'#7a1531',bordo:'#6b1226',laranja:'#f07818'};
+const cor=c=>{const k=N(c.cores).replace(/\(.*?\)/g,'').split(/,| e /).map(x=>HX[x.trim()]).filter(Boolean),t=100/k.length;return k.length?`<span class="cor" aria-hidden="true" style="background:linear-gradient(90deg,${k.map((h,i)=>`${h} ${i*t}% ${(i+1)*t}%`).join(',')})"></span>`:`<span class="cor" aria-hidden="true">${E(ini(c.nome_popular)[0])}</span>`};
+const time=k=>`<span class="time">${cor(C[k])}<span>${E(nm(C[k]))}</span></span>`;
+const est=e=>tem(e.apelido)?e.apelido:e.nome_oficial;
+const ic={est:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.500 2.600 5.400 5.900.8-4.300 4.100 1.100 5.900L12 16.800l-5.300 2.900 1.100-5.900L3.500 9.700l5.900-.8z"/></svg>',vol:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>',imp:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H4v-7h16v7h-3M7 14h10v6H7z"/></svg>'};
+let salvos=[];try{salvos=JSON.parse(localStorage.getItem('copinha27-jogos')||'[]')}catch{}
+const estrela=n=>`<button class="estrela" data-salva="${n}" aria-pressed="${salvos.includes(+n)}" aria-label="Salvar jogo ${n}" title="Salvar em Meus jogos">${ic.est}</button>`;
+const jogo=j=>`<li class="jogo"><a class="ts" href="#jogo-${j.numero}">${time(j.mandante)}${time(j.visitante)}</a><div class="on"><b>${E(j.transmissao)}</b><br>Grupo ${j.grupo}, ${E(est(S[j.estadio_codigo]))}, ${E(S[j.estadio_codigo].cidade)}</div>${estrela(j.numero)}</li>`;
+const agrupa=(l,por)=>{const m=new Map;[...l].sort((a,b)=>(a.data+a.horario+String(a.numero).padStart(3,0)).localeCompare(b.data+b.horario+String(b.numero).padStart(3,0))).forEach(j=>{const k=por(j);m.has(k)?m.get(k).push(j):m.set(k,[j])});return[...m].map(([k,v])=>`<section class="hora"><h3>${k}</h3><ul>${v.map(jogo).join('')}</ul></section>`).join('')};
+const porData=j=>`${dm(j.data)}<br><span class="peq mut">${E(j.dia)}, ${hr(j.horario)}</span>`;
+const fts=s=>[...new Set(String(s).split(';').map(x=>x.trim().split(' ')[0]))].map(k=>F[k]).filter(Boolean).map(f=>`<li>${/^http/.test(f.link)?`<a href="${E(f.link)}">${E(f.titulo)}</a>`:E(f.titulo)+' ('+E(f.link)+')'}, ${E(f.tipo)}, consulta em ${E(f.consultado_em.split('-').reverse().join('/'))}</li>`).join('');
+const fontesDe=s=>`<details class="np"><summary class="bt">Fontes consultadas</summary><ul class="lista peq">${fts(s)}</ul></details>`;
+const volta=(h,t)=>`<a class="volta np" href="#${h}">${ic.vol}${t}</a>`;
+const imp=`<button class="bt" data-imp>${ic.imp}Imprimir ou salvar em PDF</button>`;
+const DIAS=[...new Set(D.jogos.map(j=>j.data))].sort();
+let dia=(h=>DIAS.find(d=>d>=h)||DIAS.at(-1))(new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'})),fg='',ftv='',meus=false,uf='',pos='';
+const opts=(l,v)=>l.map(([k,t])=>`<option value="${E(k)}"${String(k)===String(v)?' selected':''}>${E(t)}</option>`).join('');
+const TVS=['CazéTV','Record','Ulisses TV','YouTube do Paulistão'];
+const jogos=()=>{const js=D.jogos.filter(j=>(meus?salvos.includes(j.numero):fg?j.grupo==fg:j.data===dia)&&(!fg||j.grupo==fg)&&(!ftv||j.transmissao.includes(ftv==='Record'?'Record':ftv)));const porDia=!meus&&!fg;const at=D.alteracoes.at(-1).data;
+ return `<h1>${meus?'Meus jogos':fg?`Jogos do grupo ${fg}`:`Jogos de ${DIA[js[0]?.dia]||''} ${dm(dia)}`.replace('  ',' ')}</h1><p class="mut peq" style="margin-top:4px">Horários de Brasília. Toque em um jogo para ver os dois times e a sede. Atualizado em ${dm(at)}, <a href="#novidades">veja o que mudou</a>.</p>
+ <div class="dias" role="group" aria-label="Dia">${DIAS.map(d=>{const l=D.jogos.filter(j=>j.data===d);return`<button data-dia="${d}" aria-pressed="${porDia&&d===dia}"><small>${E(l[0].dia)}</small><b>${dm(d)}</b><small>${l.length} jogos</small></button>`}).join('')}</div>
+ <div class="filtros"><button class="bt" data-meus aria-pressed="${meus}">${ic.est}Meus jogos${salvos.length?` (${salvos.length})`:''}</button><select data-f="fg" aria-label="Filtrar por grupo"><option value="">Todos os grupos</option>${opts(D.grupos.map(g=>[g.grupo,`Grupo ${g.grupo}, ${g.cidade}`]),fg)}</select><select data-f="ftv" aria-label="Filtrar por transmissão"><option value="">Todas as transmissões</option>${opts(TVS.map(t=>[t,t==='Record'?'Record, R7 e RecordPlus':t]),ftv)}</select></div>
+ ${js.length?agrupa(js,porDia?j=>hr(j.horario):porData):`<div class="vazio"><h3>${meus?'Nenhum jogo salvo ainda':'Nenhum jogo com esses filtros'}</h3><p>${meus?'Toque na estrela ao lado de um jogo para guardar aqui as partidas que você vai transmitir. A lista fica só neste aparelho.':'Troque o dia ou volte para todas as transmissões.'}</p></div>`}`};
+const grupos=()=>`<h1>Os 32 grupos</h1><p class="mut" style="margin-top:4px">Os dois primeiros de cada grupo avançam. Faltam as fichas dos grupos ${D.grupos.filter(x=>x.status==='só tabela').map(x=>x.grupo).join(', ').replace(/, (\d+)$/,' e $1')}.</p><div class="grade" style="margin-top:18px">${D.grupos.map(g=>`<div class="cx"><h3><a href="#grupo-${g.grupo}">Grupo ${g.grupo}</a></h3><p class="peq mut" style="margin:2px 0 8px">${E(g.cidade)}</p><ul class="lt">${[1,2,3,4].map(i=>lt(g['clube_'+i])).join('')}</ul></div>`).join('')}</div>`;
+const lt=(k,x='')=>`<li><a href="#clube-${k}">${cor(C[k])}${E(nm(C[k]))}${x?`<small>${x}</small>`:''}</a></li>`;
+const times=()=>{const l=D.clubes.filter(c=>!uf||c.uf===uf).sort((a,b)=>a.nome_popular.localeCompare(b.nome_popular,'pt')),let_={};l.forEach(c=>(let_[N(c.nome_popular)[0].toUpperCase()]??=[]).push(c));
+ return `<h1>Os 128 times</h1><div class="filtros"><select data-f="uf" aria-label="Filtrar por estado"><option value="">Todos os estados</option>${opts([...new Set(D.clubes.map(c=>c.uf))].sort().map(u=>[u,`${u} (${D.clubes.filter(c=>c.uf===u).length})`]),uf)}</select></div>${Object.entries(let_).map(([k,v])=>`<section class="hora"><h3>${k}</h3><ul class="lt grade" style="gap:0 28px">${v.map(c=>lt(c.codigo,'grupo '+c.grupo)).join('')}</ul></section>`).join('')}`};
+const edic=s=>s.edicoes_anteriores?`Recebeu jogos em pelo menos ${s.edicoes_anteriores} ${s.edicoes_anteriores===1?'edição anterior':'edições anteriores'} desde 1984 (${s.anos_como_sede}).`:'Nenhuma edição anterior foi encontrada.';
+const sede=(k,cheio)=>{const e=S[k],s=SD[k],l=x=>x?x.split(' | '):[],u=(k,v)=>`<div><dt>${k}</dt><dd>${v}</dd></div>`,cid=e.cidade==='São Paulo';
+ return `<div class="duas"><section><h3>${E(e.cidade)}</h3><dl class="dad">${u('População',V(s.populacao))}${u('Quem nasce lá é',V(s.gentilico))}${cid?'':u('Distância da capital',tem(s.distancia_capital_km)?E(s.distancia_capital_km)+' km':V(''))}${u('Altitude',tem(s.altitude_m)?E(s.altitude_m)+' m':V(''))}${u('Aniversário',V(s.aniversario))}</dl><h3>${cid?'A capital na Copinha':'A cidade na Copinha'}</h3><p>${s.estreia?E(s.estreia)+' ':''}${s.edicoes_anteriores||!s.estreia?E(edic(s)).replace('Recebeu',cid?'São Paulo recebeu':'Recebeu'):''}</p>${s.curiosidades_cidade?`<h3>Para contar sobre ${cid?'a região':'a cidade'}</h3><ul class="pontos">${l(s.curiosidades_cidade).map(x=>`<li>${E(x)}</li>`).join('')}</ul>`:''}</section>
+ <section><h3>${E(e.nome_oficial)}</h3><dl>${u('Apelido',V(e.apelido))}${u('Capacidade',V(e.capacidade)+(e.observacao?`<br><span class="peq mut">${E(e.observacao)}</span>`:''))}${u('Inauguração',V(s.inauguracao))}${u('Primeiro jogo',V(s.jogo_inaugural))}${u('Recorde de público',V(s.recorde_publico))}</dl>${s.curiosidades_estadio?`<h3>Para contar sobre o estádio</h3><ul class="pontos">${l(s.curiosidades_estadio).map(x=>`<li>${E(x)}</li>`).join('')}</ul>`:''}</section></div>${cheio?'':`<p style="margin-top:14px" class="np"><a href="#cidade-${k}">Abrir a página da sede</a></p>`}`};
+const cidades=()=>`<h1>Cidades e estádios</h1><p class="mut" style="margin-top:4px">Toque em uma sede para ver os dados do estádio, as curiosidades e os jogos marcados. A contagem de edições soma os verbetes da Wikipédia de 1984 a 2026. Faltam dados de 1989, 1992, 1993 e 1994, e não houve torneio em 1987 e 2021.</p><div class="grade" style="margin-top:18px">${[...D.estadios].sort((a,b)=>a.cidade.localeCompare(b.cidade,'pt')||String(a.grupo).localeCompare(b.grupo)).map(e=>{const s=SD[e.codigo],g=[...new Set(D.jogos.filter(j=>j.estadio_codigo===e.codigo).map(j=>j.grupo))];return`<div class="cx"><h3><a href="#cidade-${e.codigo}">${E(e.cidade)}</a></h3><p style="margin:2px 0 6px"><b style="font-weight:600">${E(est(e))}</b></p><p class="peq mut" style="margin:0">${e.grupo==='Final'?'Final, em 25 de janeiro':g.length?`Grupo${g.length>1?'s':''} ${g.join(' e ')}`:'Perdeu os jogos da primeira fase'}. ${s.edicoes_anteriores?`${s.edicoes_anteriores} ${s.edicoes_anteriores===1?'edição':'edições'} como sede`:'Primeira vez como sede'}</p></div>`}).join('')}</div>`;
+const cidade=k=>{const e=S[k];if(!e)return nada();const js=D.jogos.filter(j=>j.estadio_codigo===k);return `${volta('cidades','Cidades e estádios')}<h1>${E(est(e))}, em ${E(e.cidade)}</h1><div class="acoes">${imp}</div>${sede(k,1)}<h2>Jogos no estádio</h2>${js.length?agrupa(js,porData):`<p>${e.grupo==='Final'?'Recebe a final, em 25 de janeiro.':'Nenhum jogo da primeira fase marcado.'}</p>`}<h2 class="np">Fontes</h2>${fontesDe(e.fontes+'; '+SD[k].fontes)}`};
+const cruza=n=>D.matamata.filter(p=>p.fase==='Segunda fase'&&[p.lado_a,p.lado_b].some(x=>x.endsWith('Grupo '+String(n).padStart(2,'0')))).map(p=>`<li>${E(p.lado_a)} x ${E(p.lado_b)} (partida ${p.partida})</li>`).join('');
+const grupo=n=>{const g=GR[n];if(!g)return nada();return `${volta('grupos','Grupos')}<h1>Grupo ${n}, em ${E(g.cidade)}</h1><div class="acoes"><button class="bt" data-salvag="${n}">${ic.est}Salvar os seis jogos</button>${imp}</div><div class="np"><h2>Times</h2><ul class="lt grade" style="gap:0 28px">${[1,2,3,4].map(i=>lt(g['clube_'+i],selo(C[g['clube_'+i]],1))).join('')}</ul></div><h2>Jogos</h2>${agrupa(D.jogos.filter(j=>j.grupo===n),porData)}<h2>Cidade e estádio</h2>${sede(g.estadio_codigo)}<h2>Cruzamento na segunda fase</h2><ul class="lista">${cruza(n)}</ul><div class="sp">${g.status!=='só tabela'?[1,2,3,4].map(i=>`<div class="quebra">${clube(g['clube_'+i],1)}</div>`).join(''):''}</div>`};
+const selo=(c,txt)=>{const p=PJ[c.codigo]||[],t=p.some(x=>x.tipo_lista==='lista definitiva')?['Lista definitiva',1]:p.some(x=>x.tipo_lista==='pré-lista')?['Pré-lista do clube',1]:p.length?['Elenco de estudo',0]:c.ficha==='pendente'?['Ficha por fazer',0]:['Sem elenco',0];return txt?t[0]:`<span class="selo${t[1]?' ok':''}">${t[0]}</span>`};
+const ORD=['Goleiro','Defensor','Meio-campista','Atacante',AC],PL={'Goleiro':'Goleiros','Defensor':'Defensores','Meio-campista':'Meio-campistas','Atacante':'Atacantes','a confirmar':'Posição a confirmar'};
+const atleta=p=>{const nc=p.nome_camisa,cf=nc!==AC,full=p.nome_completo!==AC&&p.nome_completo!==nc?p.nome_completo:'',num=tem(p.numero_copinha),x=[];
+ x.push(p.ano_nascimento!==AC?`Nasceu em ${p.ano_nascimento}`:p.idade_em_dez_2026!==AC?`${p.idade_em_dez_2026} anos em dezembro de 2026`:'Ano de nascimento a confirmar');
+ if(p.jogos_2026!=='')x.push(`${p.jogos_2026} ${p.jogos_2026===1?'jogo':'jogos'} e ${p.gols_2026} ${p.gols_2026===1?'gol':'gols'} em 2026`);
+ if(!num&&tem(p.ultima_camisa_em_sumula))x.push(`última camisa em súmula: ${p.ultima_camisa_em_sumula}`);
+ return `<li class="jg"><span class="ini" aria-hidden="true">${num?E(p.numero_copinha):E(ini(cf?nc:full))}</span><div><b>${E(cf?nc:full)}</b>${cf&&full?`<span class="peq">${E(full)}</span><br>`:''}<span class="peq mut">${E(x.join(', '))}.${p.pronuncia?' Pronúncia: '+E(p.pronuncia)+'.':''}${p.observacao?' '+E(p.observacao):''}</span></div></li>`};
+const elenco=(k,h='h3',f='')=>ORD.filter(o=>!f||o===f).map(o=>[o,(PJ[k]||[]).filter(p=>p.posicao===o)]).filter(x=>x[1].length).map(([o,l])=>`<${h}>${PL[o]} (${l.length})</${h}><ul class="el">${l.map(atleta).join('')}</ul>`).join('')||'<p class="mut">Nenhum nome localizado até agora.</p>';
+const sit=c=>{const s=c.situacao_elenco,pj=PJ[c.codigo]||[];return `<p class="aviso">${E(s[0].toUpperCase()+s.slice(1))}${/\.$/.test(s)?'':'.'}${c.ficha==='pendente'||pj.some(p=>tem(p.numero_copinha))?'':' Números da Copinha a confirmar.'}</p>`};
+const resumo=(c,curto)=>{const L=[['Nome completo','nome_completo'],['Apelido','apelido'],['Cidade','cidade'],['Cores','cores'],['Técnico do sub-20','tecnico_sub20','tecnico_obs'],['Copinha 2026','campanha_2026'],['Melhor campanha','melhor_campanha']].filter(x=>!curto||!/^(Nome completo)$/.test(x[0]));
+ const a=`<dl>${L.map(([r,f,o])=>`<div><dt>${r}</dt><dd>${V(c[f])}${f==='cidade'&&tem(c[f])?', '+E(c.uf):''}${o&&c[o]?`<br><span class="peq mut">${E(c[o])}</span>`:''}</dd></div>`).join('')}</dl>`,b=`<h3${curto?'':' style="margin-top:0"'}>Três destaques</h3><ul class="lista">${[1,2,3].map(i=>`<li>${V(c['destaque_'+i])}</li>`).join('')}</ul>${c.preparacao?`<h3>Como chega</h3><p>${E(c.preparacao)}</p>`:''}`;
+ return curto?a+b:`<div class="duas"><div>${a}</div><div>${b}</div></div>`};
+const PEND='<p class="aviso">Ficha ainda não pesquisada. Por enquanto, só os jogos e a sede estão confirmados.</p>';
+const clube=(k,impr)=>{const c=C[k];if(!c)return nada();const js=D.jogos.filter(j=>j.mandante===k||j.visitante===k),ps=ORD.filter(o=>(PJ[k]||[]).some(p=>p.posicao===o));
+ const bl=(i,t)=>`<h2${impr?'':` id="${i}"`}>${t}</h2>`;
+ return `${impr?'':volta('grupo-'+c.grupo,'Grupo '+c.grupo)}<div class="cab"><div style="display:flex;gap:14px;align-items:center">${cor(c)}<div><h1>${E(nm(c))}</h1><p class="mut" style="margin:2px 0 0">${tem(c.apelido)?E(c.apelido)+'. ':''}Grupo ${c.grupo}. Na tabela da FPF, ${E(c.nome_na_tabela_fpf)}</p></div></div><div style="margin-top:12px">${selo(c)}</div></div>
+ ${impr?'':`<div class="pular np" role="group" aria-label="Partes da ficha">${[['resumo','Resumo'],['elenco','Elenco'],['partidas','Jogos'],['fontes-c','Fontes']].map(([a,t])=>`<button class="bt" data-ir="${a}">${t}</button>`).join('')}${imp}</div>`}
+ ${bl('resumo','Resumo')}${c.ficha==='pendente'?PEND:''}${resumo(c)}${bl('elenco','Elenco')}${sit(c)}${!impr&&ps.length>1?`<div class="filtros"><button class="bt" data-pos="" aria-pressed="${!pos}">Todos</button>${ps.map(o=>`<button class="bt" data-pos="${o}" aria-pressed="${pos===o}">${PL[o]}</button>`).join('')}</div>`:''}<div${impr?'':' id="lista"'}>${elenco(k,'h3',impr?'':pos)}</div>${bl('partidas','Jogos')}${agrupa(js,porData)}${impr?'':bl('fontes-c','Fontes')+fontesDe(c.fontes)}`};
+const partida=n=>{const j=J[n];if(!j)return nada();const a=C[j.mandante],b=C[j.visitante],e=S[j.estadio_codigo],lado=(c,i,f)=>`<section class="lado${i?'':' vis'}" data-lado="${i}"><h3 style="font-size:1.25rem;margin-top:14px"><a href="#clube-${c.codigo}">${E(nm(c))}</a></h3>${f(c)}</section>`;
+ const troca=`<div class="troca filtros np" role="group" aria-label="Time mostrado">${[a,b].map((c,i)=>`<button class="bt" data-troca="${i}" aria-pressed="${!i}">${E(c.nome_popular)}</button>`).join('')}</div>`;
+ const par=f=>troca+`<div class="duas">${lado(a,0,f)}${lado(b,1,f)}</div>`;
+ return `${volta('jogos','Jogos')}<div class="cab"><h1 style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">${E(nm(a))} x ${E(nm(b))}</h1><div class="conf"><a href="#clube-${a.codigo}">${cor(a)}${E(nm(a))}</a><i>x</i><a href="#clube-${b.codigo}">${cor(b)}${E(nm(b))}</a></div><div class="linha"><span>${DIA[j.dia]||E(j.dia)}, ${dm(j.data)}, às ${hr(j.horario)}</span><span>${E(j.transmissao)}</span><span><a href="#cidade-${e.codigo}">${E(est(e))}, ${E(e.cidade)}</a></span><span><a href="#grupo-${j.grupo}">Grupo ${j.grupo}</a>, ${j.rodada}ª rodada, jogo ${j.numero}</span></div><div class="acoes"><button class="bt" data-salva="${n}" aria-pressed="${salvos.includes(+n)}">${ic.est}<span>${salvos.includes(+n)?'Jogo salvo':'Salvar jogo'}</span></button>${imp}</div></div>
+ <div class="pular np" role="group" aria-label="Partes da página">${[['os-times','Os times'],['a-sede','Cidade e estádio'],['os-elencos','Elencos'],['o-grupo','O grupo']].map(([x,t])=>`<button class="bt" data-ir="${x}">${t}</button>`).join('')}</div>
+ <h2 id="os-times">Os times</h2>${par(c=>(c.ficha==='pendente'?PEND:'')+resumo(c,1))}
+ <h2 id="a-sede">Cidade e estádio</h2>${sede(e.codigo)}
+ <h2 id="os-elencos" class="quebra">Elencos</h2>${par(c=>selo(c)+sit(c)+elenco(c.codigo,'h3'))}
+ <h2 id="o-grupo">Outros jogos do grupo ${j.grupo}</h2>${agrupa(D.jogos.filter(x=>x.grupo===j.grupo&&x!==j),porData)}<h3>Cruzamento na segunda fase</h3><ul class="lista">${cruza(j.grupo)}</ul>`};
+const nada=()=>'<h1>Página não encontrada</h1><p><a href="#jogos">Voltar aos jogos</a></p>';
+const regul=()=>`<h1>Regulamento resumido</h1><p class="mut" style="margin:4px 0 14px">Conforme o regulamento específico da FPF, de 15 de dezembro de 2026.</p><dl>${D.regulamento.map(r=>`<div><dt>${E(r.tema)} (${E(r.base_no_documento)})</dt><dd class="n" style="max-width:74ch">${E(r.resumo)}</dd></div>`).join('')}</dl>`;
+const mata=()=>`<h1>Mata-mata</h1><p style="margin-top:4px">Os cruzamentos já estão definidos no regulamento. Data exata, horário e estádio de cada partida estão a confirmar, exceto a final, no Pacaembu.</p>${[...new Set(D.matamata.map(p=>p.fase))].map(x=>{const l=D.matamata.filter(p=>p.fase===x);return `<h2>${E(x)}, ${E(l[0].datas)}</h2><ul class="grade" style="gap:0 28px">${l.map(p=>`<li style="padding:9px 0;border-top:1px solid var(--lin)"><span class="peq mut">Partida ${p.partida}</span><br>${E(p.lado_a)} x ${E(p.lado_b)}</li>`).join('')}</ul>`}).join('')}`;
+const camp=()=>{const t={};D.campeoes.forEach(c=>{if(c.vice)(t[c.campeao]??=[]).push(c.ano)});const r=Object.entries(t).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));return `<h1>Corinthians lidera com ${t.Corinthians.length} títulos</h1><div class="duas"><div><h2>Títulos por clube</h2><ul>${r.map(([n,a])=>`<li style="padding:7px 0"><b>${E(n)}: ${a.length}</b><span class="barra" style="width:${a.length/r[0][1].length*100}%"></span></li>`).join('')}</ul></div><div><h2>Ano a ano</h2><ul class="lista">${[...D.campeoes].reverse().map(c=>`<li><b>${c.ano}</b>, ${c.vice?`<b>${E(c.campeao)}</b>, ${E(c.placar_final)} sobre ${E(c.vice)}<br><span class="peq mut">${E(c.local_final)}</span>`:E(c.campeao)}</li>`).join('')}</ul></div></div><p class="peq mut" style="margin-top:16px">Placares e locais vêm da Wikipédia e pedem conferência com a FPF antes da publicação.</p>`};
+const nov=()=>{const m=new Map;[...D.alteracoes].reverse().forEach(a=>m.has(a.data)?m.get(a.data).push(a):m.set(a.data,[a]));return `<h1>O que mudou no guia</h1>${[...m].map(([d,l])=>`<h2>${d.split('-').reverse().join('/')}</h2><ul class="lista">${l.map(a=>`<li><b>${E(a.lote)}</b><br>${E(a.o_que_mudou)}</li>`).join('')}</ul>`).join('')}`};
+const duv=()=>{const o=D.divergencias.filter(d=>d.situacao!=='resolvida'),r=D.divergencias.filter(d=>d.situacao==='resolvida'),f=l=>`<ul class="lista">${l.map(d=>`<li><b>${E(d.tema)}</b><br>${E(d.versoes)} ${E(d.qual_vale)}<br><span class="peq mut">Fontes: ${E(d.fontes)}</span></li>`).join('')}</ul>`;return `<h1>Dúvidas e fontes</h1><h2>Em aberto (${o.length})</h2><p>Quando as fontes discordam, o guia mostra as versões e indica qual está em uso.</p>${f(o)}<details style="margin-top:20px"><summary class="bt">Dúvidas resolvidas (${r.length})</summary>${f(r)}</details><h2>Todas as fontes (${D.fontes.length})</h2><details><summary class="bt">Mostrar a lista</summary><dl class="peq">${D.fontes.map(x=>`<div><dt>${E(x.codigo)}</dt><dd class="n">${fts(x.codigo).replace(/<\/?li>/g,'')}</dd></div>`).join('')}</dl></details>`};
+const mais=()=>`<h1>Mais</h1><ul class="lt" style="margin-top:14px">${[['mata-mata','Mata-mata','cruzamentos e datas'],['regulamento','Regulamento','resumo da FPF'],['campeoes','Campeões','todas as finais'],['novidades','O que mudou','atualizações do guia'],['duvidas','Dúvidas e fontes','versões e links']].map(([h,t,s])=>`<li><a href="#${h}">${t}<small>${s}</small></a></li>`).join('')}</ul>`;
+const busca=q=>{const t=N(q).trim().split(/\s+/),ok=s=>{s=N(s);return t.every(x=>s.includes(x))};
+ const cl=D.clubes.filter(c=>ok([c.nome_popular,c.uf,c.nome_na_tabela_fpf,c.nome_completo,c.apelido,c.cidade].join(' '))),es=D.estadios.filter(e=>ok([e.cidade,e.nome_oficial,e.apelido].join(' '))),pj=D.jogadores.filter(p=>ok(p.nome_completo+' '+p.nome_camisa)),max=60;
+ const b=(h,l,n)=>l.length?`<h2>${h} (${n??l.length})</h2><ul class="lt">${l.join('')}</ul>`:'';
+ return `<h1>Busca por “${E(q)}”</h1>`+(cl.length+es.length+pj.length?b('Times',cl.map(c=>lt(c.codigo,'grupo '+c.grupo)))+b('Cidades e estádios',es.map(e=>`<li><a href="#cidade-${e.codigo}">${E(e.cidade)}<small>${E(est(e))}</small></a></li>`))+b('Jogadores',pj.slice(0,max).map(p=>{const cf=p.nome_camisa!==AC,x=cf&&p.nome_completo!==AC&&p.nome_completo!==p.nome_camisa;return`<li><a href="#clube-${p.clube_codigo}">${cor(C[p.clube_codigo])}<span>${E(cf?p.nome_camisa:p.nome_completo)}${x?`<br><span class="peq mut" style="font-weight:400">${E(p.nome_completo)}</span>`:''}</span><small>${E(nm(C[p.clube_codigo]))}</small></a></li>`}),pj.length)+(pj.length>max?`<p class="mut" style="margin-top:12px">Aparecem os primeiros ${max} jogadores. Escreva mais uma parte do nome para reduzir a lista.</p>`:''):'<div class="vazio"><h3>Nada encontrado</h3><p>Tente só uma parte do nome. Elencos ainda não pesquisados ou não localizados ficam fora da busca.</p></div>')};
+const R={jogos,inicio:jogos,grupos,times,cidades,estadios:cidades,regulamento:regul,'mata-mata':mata,campeoes:camp,novidades:nov,duvidas:duv,fontes:duv,mais};
+const rota=()=>decodeURIComponent(location.hash.slice(1))||'jogos';
+const pinta=()=>{const q=$('q').value.trim(),r=rota(),m=r.match(/^(clube|grupo|jogo|cidade)-(.+)$/),b=q.length>1;$('m').innerHTML=b?busca(q):m?{clube,grupo:x=>grupo(+x),jogo:partida,cidade}[m[1]](m[2]):(R[r]||nada)();
+ const s=b?'':m?{clube:'times',grupo:'grupos',jogo:'jogos',cidade:'cidades'}[m[1]]:{inicio:'jogos',estadios:'cidades',fontes:'duvidas'}[r]||r;
+ document.querySelectorAll('.menu a').forEach(a=>{const h=a.hash.slice(1),on=h===s||h==='mais'&&/^(mata-mata|regulamento|campeoes|novidades|duvidas)$/.test(s);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ const d=document.querySelector('.dias [aria-pressed=true]');if(d)d.parentNode.scrollLeft=d.offsetLeft-d.parentNode.offsetLeft-90};
+const guarda=()=>{try{localStorage.setItem('copinha27-jogos',JSON.stringify(salvos))}catch{}};
+const foca=s=>document.querySelector(s)?.focus({preventScroll:true});
+$('q').addEventListener('input',()=>{pinta();scrollTo(0,0)});
+document.addEventListener('change',e=>{const f=e.target.dataset?.f;if(!f)return;const v=e.target.value;if(f==='fg'){fg=v}else if(f==='ftv')ftv=v;else uf=v;pinta();foca(`[data-f=${f}]`)});
+addEventListener('hashchange',()=>{$('q').value='';pos='';pinta();scrollTo(0,0);$('m').focus({preventScroll:true})});
+document.addEventListener('click',e=>{const t=s=>e.target.closest(s);let x;
+ if(x=t('[data-dia]')){dia=x.dataset.dia;fg='';meus=false;pinta();foca(`[data-dia="${dia}"]`)}
+ else if(t('[data-meus]')){meus=!meus;fg='';pinta();foca('[data-meus]')}
+ else if(x=t('[data-salva]')){const n=+x.dataset.salva;salvos=salvos.includes(n)?salvos.filter(y=>y!==n):[...salvos,n];guarda();if(meus&&rota()==='jogos'){pinta();foca('[data-meus]')}else{const on=salvos.includes(n);x.setAttribute('aria-pressed',on);const s=x.querySelector('span');if(s)s.textContent=on?'Jogo salvo':'Salvar jogo';const m=document.querySelector('[data-meus]');if(m)m.lastChild.textContent='Meus jogos'+(salvos.length?` (${salvos.length})`:'')}}
+ else if(x=t('[data-salvag]')){salvos=[...new Set([...salvos,...D.jogos.filter(j=>j.grupo==x.dataset.salvag).map(j=>j.numero)])];guarda();pinta();foca('[data-salvag]')}
+ else if(x=t('[data-ir]'))$(x.dataset.ir).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ else if(x=t('[data-pos]')){pos=x.dataset.pos;$('lista').innerHTML=elenco(rota().slice(6),'h3',pos);document.querySelectorAll('[data-pos]').forEach(b=>b.setAttribute('aria-pressed',b===x))}
+ else if(x=t('[data-troca]')){const i=x.dataset.troca;document.querySelectorAll('[data-lado]').forEach(s=>s.classList.toggle('vis',s.dataset.lado===i));document.querySelectorAll('[data-troca]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.troca===i))}
+ else if(t('[data-imp]')){if(pos){pos='';pinta()}try{print()}catch{}}
+ else if((x=t('a[href^="#"]'))&&x.hash===location.hash&&$('q').value){$('q').value='';pinta()}});
 pinta();
 }
 </script></body></html>

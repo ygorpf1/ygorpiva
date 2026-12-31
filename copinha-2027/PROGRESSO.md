@@ -1,13 +1,13 @@
 # Guia da Copinha 2027: ponto de retomada
 
-Última atualização: 28/12/2026. Etapa: piloto, lote 1 (Grupos 8, 15, 21 e 25), lote 2 (Grupos 18, 19, 27 e 31), lote 3 (Grupos 1, 3, 11 e 14), lote 4 (Grupos 4, 5, 13 e 30) e lote 5 (Grupos 2, 6, 7 e 12) entregues.
+Última atualização: 31/12/2026. Etapa: piloto, lote 1 (Grupos 8, 15, 21 e 25), lote 2 (Grupos 18, 19, 27 e 31), lote 3 (Grupos 1, 3, 11 e 14), lote 4 (Grupos 4, 5, 13 e 30), lote 5 (Grupos 2, 6, 7 e 12) e lote 6 (Grupos 10, 16, 20 e 32) entregues. Entraram também o novo layout e a aba Sedes.
 
 ## Arquivos
 
 - `base-copinha-2027.xlsx` é a fonte de tudo. As abas são ligadas pelo código do clube, como `ponte-preta-sp`.
 - `modelo.html` tem o visual. `gerar_guia.py` lê a planilha, confere a integridade e gera `index.html`.
 - `index.html` é gerado. Não edite à mão.
-- `grupo-01.pdf`, `02`, `03`, `04`, `05`, `06`, `07`, `08`, `09`, `11`, `12`, `13`, `14`, `15`, `18`, `19`, `21`, `25`, `27`, `30` e `31` são as impressões dos grupos com ficha.
+- `grupo-NN.pdf` são as impressões dos 25 grupos com ficha. `jogo-017.pdf` e `jogo-041.pdf` são as fichas dos jogos que Ygor narra.
 - `modelo-email-assessorias.md` é o pedido de fotos.
 
 ## Situação
@@ -22,8 +22,10 @@
 - Lote 4, Grupos 4, 5, 13 e 30: 16 fichas. O Botafogo-RJ reúne nomes do sub-17 e do sub-20. O Bragantino perdeu os convocados do Sul-Americano Sub-20. Sem técnico confirmado em Juventude Samas e CSA. Sem goleiro identificado em Olímpia e Capivariano.
 - Fortaleza: em 28/12 entraram os 22 relacionados publicados pelo clube.
 - Lote 5, Grupos 2, 6, 7 e 12: 16 fichas, sem nenhuma pré-lista localizada. A base do Macapá misturava os times masculino e feminino e foi separada pelos nomes. Sem técnico confirmado em Olímpico e Bangu. Sem goleiro identificado em José Bonifácio, Guarani e Sertãozinho.
-- Portuguesa (Grupo 20): o NETLUSA publicou os 29 inscritos em 28/12. Usar no lote desse grupo. https://netlusa.com.br/noticias-da-portuguesa/portuguesa-divulga-lista-com-29-inscritos-para-a-copinha-2027
-- Demais 11 grupos (10, 16, 17, 20, 22, 23, 24, 26, 28, 29 e 32): faltam fichas, elencos e capacidade dos estádios.
+- Lote 6, Grupos 10, 16, 20 e 32: 16 fichas. Em 31/12 entraram as listas de Atlético-MG, Grêmio, Botafogo, Portuguesa, União-TO, Rio Branco-ES, Fluminense-PI, Paulistano e Macapá, além de 42 horários e 23 transmissões alterados.
+- Aba `Sedes`: população, distância, altitude, aniversário, edições como sede, jogo inaugural, recorde e curiosidades. Curiosidades separadas por ` | `. A contagem vem dos verbetes da Wikipédia de 1984 a 2026, sem 1989, 1992, 1993 e 1994.
+- Página: rotas `#jogos`, `#jogo-N`, `#grupo-N`, `#clube-codigo` e `#cidade-EXX`.
+- Demais 7 grupos (17, 22, 23, 24, 26, 28 e 29): faltam fichas e elencos.
 
 ## Regras combinadas com Ygor
 
@@ -36,7 +38,7 @@
 
 ## Próximos passos
 
-1. Lote 6, com quatro grupos a combinar com Ygor.
+1. Lote 7, Grupos 17, 22, 23 e 24. Depois 26, 28 e 29.
 2. Antes de 2 e 3 de janeiro, buscar de novo as listas dos Grupos 9 e 21, que Ygor narra.
 3. Pedir a Ygor a tabela atualizada da FPF, com as mudanças dos Grupos 5, 12 e 32.
 4. Em 2 e 3 de janeiro, trocar os elencos pelas listas definitivas.
